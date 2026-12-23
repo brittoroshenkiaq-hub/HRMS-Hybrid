@@ -1,0 +1,8 @@
+"BROKEN","EPIC","FAILED","FEATURE","PASSED","SKIPPED","STORY","UNKNOWN"
+"6","","0","Dashboard feature","0","0","Verify the Dashboard search functionality","0"
+"1","","0","Login feature","0","0","Verify the login page heading is displayed correctly","0"
+"11","","0","Login feature","0","0","Verify the login with valid and Invalid credentials","0"
+"0","","0","Login feature","1","0","","0"
+"1","","0","Login feature","0","0","Verify the Remember session checkbox is displayed and clickable","0"
+"1","","0","Login feature","0","0","Verify password visibility toggle functionality","0"
+"1","","0","Login feature","0","0","Verify the clicking of Remember session entered the email and password on fields when admin redirect to login page again","0"

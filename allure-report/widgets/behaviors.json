@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"536efed61418bae9d51494fa1df1c336","name":"Login feature","statistic":{"failed":0,"broken":5,"skipped":0,"passed":1,"unknown":0,"total":6}},{"uid":"e0dd07089be44ac4f2769fb3524a6e04","name":"Dashboard feature","statistic":{"failed":0,"broken":1,"skipped":0,"passed":0,"unknown":0,"total":1}}]}
